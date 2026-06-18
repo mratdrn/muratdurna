@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Murat Durna - Software Engineer & Backend Developer. Building scalable backend systems with ASP.NET Core, Python, Docker, Redis. Portfolio website.">
+  <meta name="keywords"
+    content="Murat Durna, Software Engineer, Backend Developer, ASP.NET Core, Python, Docker, Redis, Portfolio">
+  <meta name="author" content="Murat Durna">
+  <meta property="og:title" content="Murat Durna | Software Engineer">
+  <meta property="og:description"
+    content="Software Engineer & Backend Developer passionate about scalable systems and AI integration.">
+  <title>Murat Durna | Software Engineer & Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- PARTICLES CANVAS -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">MD</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active" id="nav-hero">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Murat</span>
+        <span class="name-line accent-text">Durna</span>
+      </h1>
+      <div class="hero-title-wrapper">
+        <span class="title-prefix">I'm a </span>
+        <span class="typewriter-text" id="typewriter"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-description">
+        Building <span class="highlight">scalable backend systems</span> for the finance & banking sectors.
+        Passionate about <span class="highlight">microservices</span>, <span class="highlight">AI integration</span>,
+        and high-performance APIs.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">
+          <span>View Projects</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="contact-btn">Get in Touch</a>
+        <a href="https://github.com/mratdrn" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"
+          id="github-hero-btn" aria-label="GitHub Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path
+              d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">4+</span>
+          <span class="stat-label">Years Learning</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">B2</span>
+          <span class="stat-label">English Level</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="window-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">murat_durna.cs</span>
+        </div>
+        <div class="code-content">
+          <pre><code><span class="kw">public class</span> <span class="cls">MuratDurna</span> {
+  <span class="kw">public string</span> Role = 
+    <span class="str">"Backend Developer"</span>;
+
+  <span class="kw">public</span> string[] Skills = {
+    <span class="str">"ASP.NET Core"</span>,
+    <span class="str">"Python"</span>,
+    <span class="str">"Docker"</span>,
+    <span class="str">"Redis"</span>,
+    <span class="str">"PostgreSQL"</span>
+  };
+
+  <span class="kw">public bool</span> OpenToWork = 
+    <span class="bool">true</span>;
+
+  <span class="kw">public string</span> Focus =
+    <span class="str">"Scalable Systems"</span>
+    + <span class="str">" + AI/LLM"</span>;
+}</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text animate-on-scroll">
+          <p class="about-lead">
+            I'm a 4th-year Computer Engineering student at <strong>Çukurova University</strong> and a passionate backend
+            developer with a focus on building systems that scale.
+          </p>
+          <p>
+            My goal is to create <strong>reliable, high-performance backend architectures</strong> for the finance and
+            banking sectors — where accuracy and uptime are non-negotiable. I believe in writing clean code, following
+            SOLID principles, and continuously pushing my technical limits.
+          </p>
+          <p>
+            Currently deepening my expertise in <strong>advanced backend development</strong> and exploring how
+            <strong>Large Language Models (LLMs)</strong> can be integrated into real-world backend architectures.
+          </p>
+          <div class="about-facts">
+            <div class="fact-item">
+              <span class="fact-icon">📍</span>
+              <span>İstanbul, Türkiye</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-icon">🎓</span>
+              <span>Computer Engineering, 4th Year</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-icon">🏆</span>
+              <span>High School Valedictorian</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-icon">🌍</span>
+              <span>Turkish (Native) • English (B2)</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-icon">🤖</span>
+              <span>Focused on AI + Backend Integration</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual animate-on-scroll">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <div class="avatar-initials">MD</div>
+              <div class="avatar-ring"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <h3 class="profile-name">Murat Durna</h3>
+            <p class="profile-role">Software Engineer</p>
+            <div class="profile-links">
+              <a href="https://github.com/mratdrn" target="_blank" rel="noopener noreferrer" class="profile-link"
+                id="github-profile-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/murat-durna-" target="_blank" rel="noopener noreferrer"
+                class="profile-link" id="linkedin-profile-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+              <a href="mailto:mratdrn@gmail.com" class="profile-link" id="email-profile-link" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technical Arsenal</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category animate-on-scroll" id="skill-languages">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">C#</span>
+            <span class="skill-tag tier-1">Python</span>
+            <span class="skill-tag tier-2">JavaScript</span>
+            <span class="skill-tag tier-2">C</span>
+            <span class="skill-tag tier-2">C++</span>
+            <span class="skill-tag tier-3">HTML</span>
+            <span class="skill-tag tier-3">CSS</span>
+          </div>
+        </div>
+        <div class="skill-category animate-on-scroll" id="skill-backend">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3>Backend & Frameworks</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">ASP.NET Core</span>
+            <span class="skill-tag tier-1">Entity Framework Core</span>
+            <span class="skill-tag tier-2">RESTful APIs</span>
+            <span class="skill-tag tier-2">Flask</span>
+          </div>
+        </div>
+        <div class="skill-category animate-on-scroll" id="skill-databases">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">PostgreSQL</span>
+            <span class="skill-tag tier-1">Redis</span>
+            <span class="skill-tag tier-2">MS SQL Server</span>
+            <span class="skill-tag tier-2">MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-category animate-on-scroll" id="skill-tools">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">Docker</span>
+            <span class="skill-tag tier-1">Git & GitHub</span>
+            <span class="skill-tag tier-2">Postman</span>
+            <span class="skill-tag tier-2">Swagger</span>
+            <span class="skill-tag tier-3">Cisco Packet Tracer</span>
+          </div>
+        </div>
+        <div class="skill-category animate-on-scroll" id="skill-datascience">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <h3>Data Science & AI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">Pandas</span>
+            <span class="skill-tag tier-1">NumPy</span>
+            <span class="skill-tag tier-2">Plotly</span>
+            <span class="skill-tag tier-2">Streamlit</span>
+            <span class="skill-tag tier-1">PyTorch</span>
+            <span class="skill-tag tier-2">LoRA</span>
+          </div>
+        </div>
+        <div class="skill-category animate-on-scroll" id="skill-concepts">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+            <h3>Core Competencies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag tier-1">OOP</span>
+            <span class="skill-tag tier-1">SOLID</span>
+            <span class="skill-tag tier-1">Design Patterns</span>
+            <span class="skill-tag tier-2">Data Structures</span>
+            <span class="skill-tag tier-2">Agile / Scrum</span>
+            <span class="skill-tag tier-2">Microservices</span>
+          </div>
+        </div>
+      </div>
+      <div class="focus-banner animate-on-scroll">
+        <div class="focus-icon">🚀</div>
+        <div class="focus-content">
+          <span class="focus-label">Currently Focusing On</span>
+          <p>Specializing in <strong>advanced backend development</strong> and integrating <strong>Large Language Models
+              (LLMs) & AI</strong> capabilities into backend architectures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career Path</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <div class="timeline" id="timeline">
+
+        <div class="timeline-item animate-on-scroll" id="exp-buhari">
+          <div class="timeline-dot accent"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="exp-title">Software Development Intern</h3>
+                <span class="exp-company">🏢 Buhari Dijital Teknolojiler</span>
+              </div>
+              <span class="exp-date">Jul 2025 – Aug 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Developed a <strong>live match score service</strong> using Python, Flask, and Redis with real-time
+                sports API data fetching</li>
+              <li>Implemented <strong>Docker & Docker Compose</strong> to containerize microservices (data-fetcher +
+                API) for easy deployment</li>
+              <li>Integrated <strong>Swagger UI</strong> for API documentation and interface testing</li>
+              <li>Coordinated Redis storage with periodic data-fetch routines to ensure reliability and uptime</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Python</span><span>Flask</span><span>Redis</span><span>Docker</span><span>Swagger</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="exp-ate">
+          <div class="timeline-dot blue"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="exp-title">Student Software Engineer – Team Captain</h3>
+                <span class="exp-company">🚀 Cukurova Ate Team</span>
+              </div>
+              <span class="exp-date">Mar 2025 – Sep 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Led the <strong>software unit as team captain</strong>, contributing to web development and R&D
+                processes</li>
+              <li>Combined engineering skills with teamwork to develop <strong>sustainable and innovative
+                  solutions</strong></li>
+            </ul>
+            <div class="exp-tags">
+              <span>Leadership</span><span>Web Dev</span><span>R&D</span><span>Teamwork</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="exp-formula">
+          <div class="timeline-dot purple"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="exp-title">Sponsorship Subteam Lead</h3>
+                <span class="exp-company">🏎️ 1.5 Formula Student Team</span>
+              </div>
+              <span class="exp-date">Jul 2025 – Aug 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Managed <strong>sponsor relations</strong> and prepared compelling sponsorship proposals</li>
+              <li>Secured funding for team projects through strategic outreach and partnership development</li>
+              <li>Enhanced <strong>communication and leadership</strong> skills through cross-functional collaboration
+              </li>
+            </ul>
+            <div class="exp-tags">
+              <span>Leadership</span><span>Communication</span><span>Business Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="exp-creative">
+          <div class="timeline-dot orange"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="exp-title">Customer Relations Specialist</h3>
+                <span class="exp-company">👔 Creative Ayakkabıcılık</span>
+              </div>
+              <span class="exp-date">Sep 2021 – Sep 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Managed <strong>financial data tracking</strong>, payment collections, and post-sales client relations
+              </li>
+              <li>Successfully handled reconciliation and collection of <strong>33,000,000 TL</strong>, demonstrating
+                high accountability and precision</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Finance</span><span>Client Relations</span><span>Data Tracking</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll" id="exp-uva">
+          <div class="timeline-dot green"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="exp-title">Student Software Engineer</h3>
+                <span class="exp-company">🤖 1.5 Adana UVA Team</span>
+              </div>
+              <span class="exp-date">Mar 2022 – May 2022</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Developed <strong>computer vision modules</strong> for object detection and mapping using Python and
+                OpenCV</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Python</span><span>OpenCV</span><span>Computer Vision</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Match Score -->
+        <div class="project-card featured animate-on-scroll" id="project-matchscore">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon-wrap" style="--color: #00d4aa;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <div class="project-badges">
+              <span class="project-badge featured-badge">⭐ Featured</span>
+              <span class="project-badge">Microservice</span>
+            </div>
+          </div>
+          <h3 class="project-title">Match Score API</h3>
+          <p class="project-desc">
+            A microservice-architecture project that fetches live sports match data via external API, stores it in
+            Redis, and serves real-time scores through a Flask HTTP API. Fully containerized with Docker Compose.
+          </p>
+          <div class="project-tech">
+            <span>Python</span><span>Flask</span><span>Redis</span><span>Docker</span><span>Swagger</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mratdrn/match-score" target="_blank" rel="noopener noreferrer"
+              class="project-link" id="match-score-github" aria-label="Match Score GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Football Field -->
+        <div class="project-card featured animate-on-scroll" id="project-football">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon-wrap" style="--color: #6366f1;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18M3 15h18M9 3v18M15 3v18" />
+              </svg>
+            </div>
+            <div class="project-badges">
+              <span class="project-badge featured-badge">⭐ Featured</span>
+              <span class="project-badge">Backend API</span>
+            </div>
+          </div>
+          <h3 class="project-title">Football Field Reservation</h3>
+          <p class="project-desc">
+            A full-featured ASP.NET Core 9 RESTful API for hali saha (five-a-side field) management. Includes JWT auth,
+            role-based access (Admin/Member), conflict-checked reservation system, and EF Core + PostgreSQL integration.
+          </p>
+          <div class="project-tech">
+            <span>C#</span><span>ASP.NET Core 9</span><span>PostgreSQL</span><span>JWT</span><span>EF
+              Core</span><span>Swagger</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mratdrn/footballField" target="_blank" rel="noopener noreferrer"
+              class="project-link" id="football-github" aria-label="Football Field GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Low Rank Adaptation -->
+        <div class="project-card animate-on-scroll" id="project-lora">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="--color: #f59e0b;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18" />
+              </svg>
+            </div>
+            <div class="project-badges">
+              <span class="project-badge ai-badge">🤖 AI / ML</span>
+            </div>
+          </div>
+          <h3 class="project-title">LoRA vs Full Fine-Tuning</h3>
+          <p class="project-desc">
+            Comparative analysis of Low-Rank Adaptation (LoRA) vs Full Fine-Tuning on ResNet-50 for bean leaf disease
+            detection. LoRA reduced trainable parameters by 2300x while achieving 90%+ accuracy at 10 epochs.
+          </p>
+          <div class="project-tech">
+            <span>Python</span><span>PyTorch</span><span>LoRA</span><span>ResNet-50</span><span>AI/ML</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mratdrn/lowRankAdaptation" target="_blank" rel="noopener noreferrer"
+              class="project-link" id="lora-github" aria-label="LoRA GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- DataVis -->
+        <div class="project-card animate-on-scroll" id="project-datavis">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="--color: #ec4899;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+              </svg>
+            </div>
+            <div class="project-badges">
+              <span class="project-badge">Dashboard</span>
+              <span class="project-badge">Team Project</span>
+            </div>
+          </div>
+          <h3 class="project-title">DataVis Dashboard</h3>
+          <p class="project-desc">
+            Interactive e-commerce analytics dashboard built with Streamlit & Plotly. Features Sankey diagrams,
+            treemaps, choropleth maps, parallel coordinates, and dynamic filtering. Built in a 3-person team.
+          </p>
+          <div class="project-tech">
+            <span>Python</span><span>Streamlit</span><span>Pandas</span><span>Plotly</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mratdrn/DataVis" target="_blank" rel="noopener noreferrer" class="project-link"
+              id="datavis-github" aria-label="DataVis GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Mockingbird -->
+        <div class="project-card animate-on-scroll" id="project-mockingbird">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="--color: #e11d48;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+              </svg>
+            </div>
+            <div class="project-badges">
+              <span class="project-badge">Frontend</span>
+            </div>
+          </div>
+          <h3 class="project-title">Mockingbird Web</h3>
+          <p class="project-desc">
+            A creative web project designed for couples on special occasions. Features animated hearts, background music
+            playback, and responsive design with smooth CSS animations.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flexbox</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/mratdrn/mockingbird" target="_blank" rel="noopener noreferrer"
+              class="project-link" id="mockingbird-github" aria-label="Mockingbird GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- More on GitHub CTA -->
+        <div class="project-card github-cta animate-on-scroll" id="project-more">
+          <div class="github-cta-content">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="github-big-icon">
+              <path
+                d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+            </svg>
+            <h3>See All Projects</h3>
+            <p>Explore my full repository collection on GitHub</p>
+            <a href="https://github.com/mratdrn" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+              id="github-all-projects">
+              Visit GitHub Profile
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card animate-on-scroll" id="edu-university">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-content">
+            <div class="edu-header">
+              <div>
+                <h3>Computer Engineering</h3>
+                <span class="edu-school">Çukurova University</span>
+              </div>
+              <span class="edu-date">2021 – Present</span>
+            </div>
+            <p class="edu-detail">Currently a 4th Year Student, building a deep foundation in software architecture,
+              algorithms, and systems engineering.</p>
+            <div class="edu-tags">
+              <span>Software Architecture</span>
+              <span>Algorithms</span>
+              <span>Systems Engineering</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card animate-on-scroll" id="edu-highschool">
+          <div class="edu-icon">🏆</div>
+          <div class="edu-content">
+            <div class="edu-header">
+              <div>
+                <h3>High School Diploma</h3>
+                <span class="edu-school">Sabri Ülker Anadolu High School</span>
+              </div>
+              <span class="edu-date">2017 – 2021</span>
+            </div>
+            <p class="edu-detail">Graduated as <strong>Valedictorian (1st in class)</strong>, demonstrating exceptional
+              academic discipline and commitment to excellence.</p>
+            <div class="edu-tags">
+              <span>🥇 Ranked 1st in Class</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Open for job opportunities, collaborations, and interesting conversations.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info animate-on-scroll">
+          <h3>Contact Information</h3>
+          <div class="contact-items">
+            <a href="mailto:mratdrn@gmail.com" class="contact-item" id="contact-email">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">mratdrn@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+905343497805" class="contact-item" id="contact-phone">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+90 534 349 78 05</span>
+              </div>
+            </a>
+            <a href="https://github.com/mratdrn" target="_blank" rel="noopener noreferrer" class="contact-item"
+              id="contact-github">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/mratdrn</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/murat-durna-" target="_blank" rel="noopener noreferrer"
+              class="contact-item" id="contact-linkedin">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/murat-durna-</span>
+              </div>
+            </a>
+            <a href="https://wa.me/905343497805" target="_blank" rel="noopener noreferrer" class="contact-item"
+              id="contact-whatsapp">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">+90 534 349 78 05</span>
+              </div>
+            </a>
+            <div class="contact-item no-link">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">İstanbul, Türkiye</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap animate-on-scroll">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="John Doe" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required
+                autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Job Opportunity / Collaboration">
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about the opportunity..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="send-message-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              Send Message
+            </button>
+            <div class="form-note">
+              💡 This will open your email client with the message pre-filled.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">MD</span>
+          <span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">Designed & built by <strong>Murat Durna</strong> · 2025</p>
+        <div class="footer-links">
+          <a href="https://github.com/mratdrn" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path
+                d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/murat-durna" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
