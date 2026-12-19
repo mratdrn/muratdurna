@@ -181,12 +181,12 @@ document.addEventListener('DOMContentLoaded', () => {
   // Typewriter
   const typewriterEl = document.getElementById('typewriter');
   const phrases = [
-    'Backend Developer',
-    'Software Engineer',
-    'ASP.NET Core Dev',
-    'API Architect',
-    'Docker Enthusiast',
-    'AI/LLM Explorer'
+    'a Backend Developer',
+    'a Software Engineer',
+    'an ASP.NET Core Dev',
+    'an API Architect',
+    'a Docker Enthusiast',
+    'an AI/LLM Explorer'
   ];
   let phraseIdx = 0, charIdx = 0, isDeleting = false;
 
