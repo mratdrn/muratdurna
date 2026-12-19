@@ -243,13 +243,13 @@ document.addEventListener('DOMContentLoaded', () => {
   if (contactForm) {
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name      = document.getElementById('contactName').value.trim();
+      const name      = document.getElementById('contactName').value.trim() || 'Visitor';
       const email     = document.getElementById('contactEmail').value.trim();
       const subject   = document.getElementById('contactSubject').value.trim() || 'Message from Portfolio';
       const message   = document.getElementById('contactMessage').value.trim();
       const submitBtn = document.getElementById('send-message-btn');
 
-      if (!name || !email || !message) {
+      if (!email || !message) {
         showToast('Please fill in all required fields.', 'error');
         return;
       }
