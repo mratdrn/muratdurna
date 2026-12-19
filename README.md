@@ -23,43 +23,6 @@ Welcome to my personal portfolio website source code repository! This project wa
 
 ---
 
-## Project Structure
-
-```bash
-wbst/
-├── index.html     # Main HTML5 page structure and SEO metadata
-├── style.css      # Core design system, variables, layouts, and animations
-├── script.js      # Interactive elements, particles, cursors, and animations
-└── README.md      # Repo documentation
-```
-
----
-
-## Running Locally
-
-To run the project on your local machine:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/mratdrn/mratdrn.github.io.git
-   ```
-
-2. **Serve the project:**
-   `index.html` file can be opened directly by double-clicking it in your browser, or you can run a local server:
-
-   - **Using Node.js:**
-     ```bash
-     npx serve
-     ```
-   - **Using Python:**
-     ```bash
-     python -m http.server 8000
-     ```
-
-3. Open `http://localhost:3000` (or `http://localhost:8000` for Python) in your browser.
-
----
-
 ## Contact & Connections
 
 - **Email:** mratdrn@gmail.com
@@ -93,43 +56,6 @@ Kişisel portfolyo web sitemin kaynak kod reposuna hoş geldiniz! Bu proje, bir 
 
 - **Ön Yüz Temelleri:** HTML5, CSS3 (Vanilla), JavaScript (ES6+)
 - **Tasarım Sistemi:** Özel yazı tipleri (Inter & JetBrains Mono) ve esnek CSS Flexbox/Grid yerleşimleri.
-
----
-
-## Proje Yapısı
-
-```bash
-wbst/
-├── index.html     # Ana HTML5 sayfa yapısı ve SEO metadataları
-├── style.css      # Çekirdek tasarım sistemi, değişkenler ve animasyonlar
-├── script.js      # Etkileşimli elemanlar, partiküller ve imleç mantığı
-└── README.md      # Repo dokümantasyonu
-```
-
----
-
-## Yerel Olarak Çalıştırma
-
-Projeyi kendi bilgisayarınızda çalıştırmak için:
-
-1. **Depoyu klonlayın:**
-   ```bash
-   git clone https://github.com/mratdrn/mratdrn.github.io.git
-   ```
-
-2. **Yerel sunucuyu başlatın:**
-   `index.html` dosyasına çift tıklayarak doğrudan tarayıcıda açabileceğiniz gibi, yerel bir sunucu da başlatabilirsiniz:
-
-   - **Node.js ile:**
-     ```bash
-     npx serve
-     ```
-   - **Python ile:**
-     ```bash
-     python -m http.server 8000
-     ```
-
-3. Tarayıcınızdan `http://localhost:3000` (veya Python için `http://localhost:8000`) adresini açın.
 
 ---
 
