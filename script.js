@@ -241,22 +241,53 @@ document.addEventListener('DOMContentLoaded', () => {
   // Contact form
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name    = document.getElementById('contactName').value.trim();
-      const email   = document.getElementById('contactEmail').value.trim();
-      const subject = document.getElementById('contactSubject').value.trim() || 'Message from Portfolio';
-      const message = document.getElementById('contactMessage').value.trim();
+      const name      = document.getElementById('contactName').value.trim();
+      const email     = document.getElementById('contactEmail').value.trim();
+      const subject   = document.getElementById('contactSubject').value.trim() || 'Message from Portfolio';
+      const message   = document.getElementById('contactMessage').value.trim();
+      const submitBtn = document.getElementById('send-message-btn');
 
       if (!name || !email || !message) {
         showToast('Please fill in all required fields.', 'error');
         return;
       }
 
-      const mailtoURL = `mailto:mratdrn@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
-      window.open(mailtoURL, '_blank');
-      showToast('✅ Email client opened! Message is ready to send.', 'success');
-      contactForm.reset();
+      const originalBtnHTML = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: 'eaab94ef-5a7e-4916-ad39-6eefc1b20512',
+            from_name: 'Portfolio Contact Form',
+            name,
+            email,
+            subject,
+            message
+          })
+        });
+
+        const result = await response.json();
+        if (response.ok && result.success) {
+          showToast('✅ Message sent successfully! I will get back to you soon.', 'success');
+          contactForm.reset();
+        } else {
+          showToast('❌ Failed to send message. Please try again.', 'error');
+        }
+      } catch {
+        showToast('❌ Network error. Please try again later.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
     });
   }
 
